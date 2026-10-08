@@ -4,12 +4,12 @@
     "firstName": "Pahasara",
     "role": "Full Stack Developer",
     "tagline": "I make the complex simple.",
-    "intro": "Final-year Software Engineering student building web and mobile products end to end — from database schema and APIs to the pixels people actually touch.",
+    "intro": "Final-year Software Engineering student building web and mobile products end to end, from database schema and APIs to the pixels people actually touch.",
     "about": [
       "I'm a final-year BSc (Hons) Software Engineering student at ICBT Campus (Cardiff Metropolitan University), based in Kandy, Sri Lanka.",
       "I'm currently a Software Engineering Intern at Raxwo (Pvt) Ltd, a custom software company building web, mobile, ERP and POS solutions for businesses in Sri Lanka and worldwide.",
       "I enjoy the whole stack: designing role-based systems and concurrency-safe backends, shipping cross-platform mobile apps in Flutter, and wiring LLMs like Claude into products that feel genuinely useful.",
-      "Before that, I spent a year as an IT Support Assistant keeping an office's machines and network running — which taught me that software only matters when it works for the people using it."
+      "Before that, I spent a year as an IT Support Assistant keeping an office's machines and network running. It taught me that software only matters when it works for the people using it."
     ],
     "location": "Kandy, Sri Lanka",
     "email": "pahasaralekamge908@gmail.com",
@@ -35,7 +35,7 @@
       },
       {
         "value": "3",
-        "label": "Platforms — web, mobile, AI"
+        "label": "Platforms: web, mobile and AI"
       }
     ],
     "currentRole": {
@@ -51,7 +51,7 @@
       "title": "Software Engineering Intern",
       "org": "Raxwo (Pvt) Ltd · Weliweriya",
       "url": "https://raxwo.net/",
-      "period": "2026 — Present",
+      "period": "2026 – Present",
       "points": [
         "Working with the development team on custom software, web and mobile applications for clients in Sri Lanka and abroad.",
         "Contributing to Raxwo's business products, including industry-specific ERP and POS systems."
@@ -61,7 +61,7 @@
       "type": "education",
       "title": "BSc (Hons) Software Engineering",
       "org": "ICBT Campus · Cardiff Metropolitan University",
-      "period": "2025 — Present",
+      "period": "2025 – Present",
       "points": [
         "Final year. Focus on full-stack, mobile and AI-integrated systems."
       ],
@@ -80,7 +80,7 @@
       "type": "work",
       "title": "IT Support Assistant (Part-time)",
       "org": "New Kandy Delight, Manikhinna",
-      "period": "2024 — 2025",
+      "period": "2024 – 2025",
       "points": [
         "Diagnosed and resolved hardware and software issues across office computers and peripherals, minimising downtime.",
         "Delivered responsive day-to-day technical support to staff.",
@@ -192,7 +192,7 @@
   "services": [
     {
       "title": "Web Development",
-      "desc": "Fast, responsive web apps with React and Next.js — built to be maintained, not just launched.",
+      "desc": "Fast, responsive web apps with React and Next.js, built to be maintained, not just launched.",
       "tags": [
         "React",
         "Next.js",
@@ -218,7 +218,7 @@
     },
     {
       "title": "AI Integration",
-      "desc": "Putting LLMs like Claude to work inside products — itineraries, assistants, smart workflows.",
+      "desc": "Putting LLMs like Claude to work inside products: itineraries, assistants, smart workflows.",
       "tags": [
         "Claude API",
         "FastAPI"

@@ -118,7 +118,7 @@ function ProjectModal({ project, index, onClose }) {
               </a>
             )}
             {!project.github && !project.live && (
-              <p className="muted">{project.isPrivate ? '🔒 The code is private — happy to walk through it or give a demo on request.' : 'Source available on request.'}</p>
+              <p className="muted">{project.isPrivate ? '🔒 The code is private, but I’m happy to walk through it or give a demo on request.' : 'Source available on request.'}</p>
             )}
           </div>
         </div>
@@ -139,7 +139,7 @@ export default function Projects({ projects, profile }) {
     <section className="section" id="work">
       <div className="container">
         <SectionHead index="02" label="Selected work" title={<>Things I've <em className="serif">built</em>.</>}>
-          From multi-branch business platforms to AI travel planners — click any project for the details.
+          From multi-branch business platforms to AI travel planners. Click any project for the details.
         </SectionHead>
 
         <Reveal>
@@ -180,7 +180,7 @@ export default function Projects({ projects, profile }) {
               <span className="more-work-num serif">20+</span>
               <span className="more-work-text">
                 <strong>These are the highlights.</strong>
-                <span className="muted">I've built 20+ projects in total — browse the rest on GitHub.</span>
+                <span className="muted">I've built 20+ projects in total. Browse the rest on GitHub.</span>
               </span>
               <span className="btn btn--ghost btn--small"><Icon.github width={16} /> View GitHub <Icon.arrow width={16} /></span>
             </a>

@@ -403,7 +403,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .tl-org { color: var(--muted); font-size: 15px; margin-top: 2px; }
 .tl-points { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
 .tl-points li { position: relative; padding-left: 18px; color: var(--muted); font-size: 15px; }
-.tl-points li::before { content: '—'; position: absolute; left: 0; color: var(--line-strong); }
+.tl-points li::before { content: '•'; position: absolute; left: 0; color: var(--line-strong); }
 @media (max-width: 700px) {
   .timeline::before { left: 5px; }
   .tl-item { grid-template-columns: 22px 1fr; }

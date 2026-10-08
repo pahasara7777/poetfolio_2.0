@@ -31,7 +31,7 @@ const contactLimiter = rateLimit({
   limit: 5,
   standardHeaders: 'draft-7',
   legacyHeaders: false,
-  message: { error: 'Too many messages — please try again in an hour.' },
+  message: { error: 'Too many messages. Please try again in an hour.' },
 });
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

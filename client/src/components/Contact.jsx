@@ -23,7 +23,7 @@ export default function Contact({ profile }) {
       const offline = !err.status || err.status >= 500 || err.status === 404;
       setState({
         status: 'error',
-        error: offline ? `The message service is offline right now — email me directly at ${profile.email}.` : err.message,
+        error: offline ? `The message service is offline right now. Email me directly at ${profile.email}.` : err.message,
         fields: err.fields || {},
       });
     }
@@ -73,7 +73,7 @@ export default function Contact({ profile }) {
                 <motion.div key="ok" className="form-success" initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }}>
                   <span className="form-success-icon"><Icon.check width={28} /></span>
                   <h3>Message sent</h3>
-                  <p className="muted">Thanks for reaching out — I'll get back to you soon.</p>
+                  <p className="muted">Thanks for reaching out! I'll get back to you soon.</p>
                   <button type="button" className="btn btn--ghost btn--small" onClick={() => setState({ status: 'idle', error: '', fields: {} })}>
                     Send another
                   </button>

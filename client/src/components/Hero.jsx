@@ -45,7 +45,7 @@ export default function Hero({ profile }) {
 
           <motion.p className="hero-sub" {...rise(0.32)}>
             <span className="mono hero-role">{profile.role}</span>
-            {' '}— I make the <em className="serif">complex</em> simple. {profile.intro}
+            {' '}I make the <em className="serif">complex</em> simple. {profile.intro}
           </motion.p>
 
           <motion.div className="hero-ctas" {...rise(0.42)}>

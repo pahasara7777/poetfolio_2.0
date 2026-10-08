@@ -225,7 +225,7 @@ function ProfileEditor({ token, onAuthError }) {
   async function save() {
     let parsed;
     try { parsed = JSON.parse(text); } catch (e) { setStatus(`Invalid JSON: ${e.message}`); return; }
-    try { await admin.saveProfile(token, parsed); setStatus('Saved ✓ — refresh the site to see changes.'); }
+    try { await admin.saveProfile(token, parsed); setStatus('Saved ✓ Refresh the site to see changes.'); }
     catch (e) { setStatus(e.message); }
   }
 
@@ -236,7 +236,7 @@ function ProfileEditor({ token, onAuthError }) {
         <button className="btn btn--accent btn--small" onClick={save}>Save</button>
       </div>
       <p className="admin-note">
-        Edit your bio, stats, journey (timeline), skills and services. Keep the same structure — text in quotes, items separated by commas.
+        Edit your bio, stats, journey (timeline), skills and services. Keep the same structure: text in quotes, items separated by commas.
       </p>
       {error && <p className="form-error">{error}</p>}
       {status && <p className="admin-note" role="status">{status}</p>}

@@ -9,6 +9,6 @@ export function requireAdmin(req, res, next) {
     if (payload.role !== 'admin') throw new Error('bad role');
     next();
   } catch {
-    res.status(401).json({ error: 'Session expired — please sign in again' });
+    res.status(401).json({ error: 'Session expired. Please sign in again' });
   }
 }

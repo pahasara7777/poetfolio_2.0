@@ -12,7 +12,7 @@ const router = Router();
 const loginLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 10,
-  message: { error: 'Too many attempts — wait 15 minutes.' },
+  message: { error: 'Too many attempts. Wait 15 minutes.' },
 });
 
 function safeEqual(a, b) {
