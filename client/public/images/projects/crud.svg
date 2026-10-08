@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="0%" r="80%"><stop offset="0" stop-color="#38d6e8" stop-opacity=".3"/><stop offset="1" stop-color="#38d6e8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0c1012"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <!-- login card -->
+  <g transform="translate(150 230) rotate(-4)">
+    <rect width="440" height="520" rx="24" fill="#151b1e" stroke="#253036" stroke-width="2"/>
+    <circle cx="220" cy="80" r="34" fill="#38d6e8" fill-opacity=".18"/><path d="M206 80 v-8 a14 14 0 0 1 28 0 v8" stroke="#38d6e8" stroke-width="4" fill="none"/><rect x="200" y="78" width="40" height="28" rx="6" fill="#38d6e8"/>
+    <text x="220" y="160" fill="#e6f1f3" font-size="26" font-weight="700" text-anchor="middle">Welcome back</text>
+    <text x="40" y="216" fill="#7f9196" font-size="13">EMAIL</text><rect x="40" y="228" width="360" height="52" rx="12" fill="#1c2427"/><text x="60" y="260" fill="#e6f1f3" font-size="16">pahasara@example.com</text>
+    <text x="40" y="314" fill="#7f9196" font-size="13">PASSWORD</text><rect x="40" y="326" width="360" height="52" rx="12" fill="#1c2427"/><text x="60" y="360" fill="#e6f1f3" font-size="20" letter-spacing="4">••••••••</text>
+    <rect x="40" y="408" width="360" height="54" rx="27" fill="#38d6e8"/><text x="220" y="442" fill="#0c1012" font-size="17" font-weight="700" text-anchor="middle">Sign in</text>
+    <text x="220" y="492" fill="#7f9196" font-size="14" text-anchor="middle">bcrypt · JWT session</text>
+  </g>
+  <!-- admin dashboard -->
+  <g transform="translate(660 170) rotate(2)">
+    <rect width="800" height="640" rx="24" fill="#151b1e" stroke="#253036" stroke-width="2"/>
+    <text x="40" y="66" fill="#e6f1f3" font-size="26" font-weight="700">Admin dashboard</text>
+    <rect x="640" y="38" width="120" height="36" rx="18" fill="#38d6e8" fill-opacity=".16"/><text x="700" y="61" fill="#38d6e8" font-size="14" text-anchor="middle">role: admin</text>
+    <rect x="40" y="100" width="560" height="52" rx="12" fill="#1c2427"/><text x="60" y="132" fill="#7f9196" font-size="16">New item title…</text>
+    <rect x="616" y="100" width="144" height="52" rx="12" fill="#38d6e8"/><text x="688" y="132" fill="#0c1012" font-size="16" font-weight="700" text-anchor="middle">+ Create</text>
+    <g font-size="16">
+      <rect x="40" y="180" width="720" height="84" rx="14" fill="#1c2427"/><text x="64" y="216" fill="#e6f1f3" font-weight="600">Quarterly report</text><text x="64" y="242" fill="#7f9196" font-size="14">Summary of Q3 results</text>
+      <rect x="560" y="204" width="80" height="36" rx="10" fill="#253036"/><text x="600" y="227" fill="#e6f1f3" font-size="14" text-anchor="middle">Edit</text><rect x="652" y="204" width="88" height="36" rx="10" fill="#ff6b6b" fill-opacity=".15"/><text x="696" y="227" fill="#ff6b6b" font-size="14" text-anchor="middle">Delete</text>
+      <rect x="40" y="280" width="720" height="84" rx="14" fill="#1c2427"/><text x="64" y="316" fill="#e6f1f3" font-weight="600">Team onboarding</text><text x="64" y="342" fill="#7f9196" font-size="14">Checklist for new members</text>
+      <rect x="560" y="304" width="80" height="36" rx="10" fill="#253036"/><text x="600" y="327" fill="#e6f1f3" font-size="14" text-anchor="middle">Edit</text><rect x="652" y="304" width="88" height="36" rx="10" fill="#ff6b6b" fill-opacity=".15"/><text x="696" y="327" fill="#ff6b6b" font-size="14" text-anchor="middle">Delete</text>
+      <rect x="40" y="380" width="720" height="84" rx="14" fill="#1c2427"/><text x="64" y="416" fill="#e6f1f3" font-weight="600">Product roadmap</text><text x="64" y="442" fill="#7f9196" font-size="14">Next release priorities</text>
+      <rect x="560" y="404" width="80" height="36" rx="10" fill="#253036"/><text x="600" y="427" fill="#e6f1f3" font-size="14" text-anchor="middle">Edit</text><rect x="652" y="404" width="88" height="36" rx="10" fill="#ff6b6b" fill-opacity=".15"/><text x="696" y="427" fill="#ff6b6b" font-size="14" text-anchor="middle">Delete</text>
+    </g>
+    <text x="40" y="530" fill="#38d6e8" font-size="15" font-family="JetBrains Mono, monospace">GET  /api/items      200</text>
+    <text x="40" y="560" fill="#38d6e8" font-size="15" font-family="JetBrains Mono, monospace">POST /api/items      201</text>
+    <text x="40" y="590" fill="#7f9196" font-size="15" font-family="JetBrains Mono, monospace">DELETE /api/items/:id  204</text>
+  </g>
+</svg>

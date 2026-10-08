@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#3ddc84" stop-opacity=".3"/><stop offset="1" stop-color="#3ddc84" stop-opacity="0"/></radialGradient>
+    <clipPath id="s1"><rect width="380" height="780" rx="48"/></clipPath>
+    <clipPath id="s2"><rect width="380" height="780" rx="48"/></clipPath>
+  </defs>
+  <rect width="1600" height="1000" fill="#0e1210"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <!-- phone 1: shop -->
+  <g transform="translate(400 130) rotate(-6)">
+    <rect x="-12" y="-12" width="404" height="804" rx="58" fill="#050607" stroke="#2a2e35" stroke-width="2"/>
+    <g clip-path="url(#s1)">
+      <rect width="380" height="780" fill="#141917"/>
+      <text x="26" y="78" fill="#8d9099" font-size="14">Deliver to · Kandy</text>
+      <text x="26" y="114" fill="#ece9e2" font-size="26" font-weight="700">Fresh groceries</text>
+      <rect x="26" y="136" width="328" height="48" rx="24" fill="#1d2421"/><text x="52" y="166" fill="#8d9099" font-size="15">Search vegetables, fruit…</text>
+      <g font-size="14">
+        <rect x="26" y="204" width="88" height="34" rx="17" fill="#3ddc84"/><text x="70" y="226" fill="#0e1210" text-anchor="middle" font-weight="600">All</text>
+        <rect x="122" y="204" width="96" height="34" rx="17" fill="#1d2421"/><text x="170" y="226" fill="#b9bcc4" text-anchor="middle">Fruit</text>
+        <rect x="226" y="204" width="110" height="34" rx="17" fill="#1d2421"/><text x="281" y="226" fill="#b9bcc4" text-anchor="middle">Veggies</text>
+      </g>
+      <g>
+        <rect x="26" y="258" width="158" height="220" rx="20" fill="#1d2421"/><circle cx="105" cy="336" r="48" fill="#ff6b4a"/><path d="M105 290 q8 -14 20 -12" stroke="#3ddc84" stroke-width="5" fill="none"/>
+        <text x="42" y="420" fill="#ece9e2" font-size="16" font-weight="600">Tomatoes</text><text x="42" y="452" fill="#3ddc84" font-size="16" font-weight="700">LKR 320</text>
+        <rect x="196" y="258" width="158" height="220" rx="20" fill="#1d2421"/><ellipse cx="275" cy="336" rx="34" ry="54" fill="#ffd34d" transform="rotate(30 275 336)"/>
+        <text x="212" y="420" fill="#ece9e2" font-size="16" font-weight="600">Bananas</text><text x="212" y="452" fill="#3ddc84" font-size="16" font-weight="700">LKR 240</text>
+        <rect x="26" y="490" width="158" height="220" rx="20" fill="#1d2421"/><circle cx="105" cy="568" r="46" fill="#8bd450"/><circle cx="105" cy="568" r="30" fill="#6bbf3a"/>
+        <text x="42" y="652" fill="#ece9e2" font-size="16" font-weight="600">Cabbage</text><text x="42" y="684" fill="#3ddc84" font-size="16" font-weight="700">LKR 180</text>
+        <rect x="196" y="490" width="158" height="220" rx="20" fill="#1d2421"/><path d="M275 520 l26 90 h-52z" fill="#ff9b3d"/><path d="M275 520 l-10 -18 M275 520 l10 -18" stroke="#3ddc84" stroke-width="5"/>
+        <text x="212" y="652" fill="#ece9e2" font-size="16" font-weight="600">Carrots</text><text x="212" y="684" fill="#3ddc84" font-size="16" font-weight="700">LKR 260</text>
+      </g>
+    </g>
+  </g>
+  <!-- phone 2: cart -->
+  <g transform="translate(860 110) rotate(5)">
+    <rect x="-12" y="-12" width="404" height="804" rx="58" fill="#050607" stroke="#2a2e35" stroke-width="2"/>
+    <g clip-path="url(#s2)">
+      <rect width="380" height="780" fill="#141917"/>
+      <text x="26" y="96" fill="#ece9e2" font-size="26" font-weight="700">My cart</text>
+      <g font-size="16">
+        <rect x="26" y="126" width="328" height="88" rx="18" fill="#1d2421"/><circle cx="70" cy="170" r="26" fill="#ff6b4a"/><text x="110" y="164" fill="#ece9e2" font-weight="600">Tomatoes</text><text x="110" y="190" fill="#8d9099" font-size="14">1 kg</text>
+        <rect x="262" y="154" width="76" height="32" rx="16" fill="#26302c"/><text x="300" y="175" fill="#ece9e2" text-anchor="middle">−  2  +</text>
+        <rect x="26" y="226" width="328" height="88" rx="18" fill="#1d2421"/><ellipse cx="70" cy="270" rx="16" ry="28" fill="#ffd34d" transform="rotate(30 70 270)"/><text x="110" y="264" fill="#ece9e2" font-weight="600">Bananas</text><text x="110" y="290" fill="#8d9099" font-size="14">1 bunch</text>
+        <rect x="262" y="254" width="76" height="32" rx="16" fill="#26302c"/><text x="300" y="275" fill="#ece9e2" text-anchor="middle">−  1  +</text>
+        <rect x="26" y="326" width="328" height="88" rx="18" fill="#1d2421"/><path d="M70 296 l14 48 h-28z" transform="translate(0 50)" fill="#ff9b3d"/><text x="110" y="364" fill="#ece9e2" font-weight="600">Carrots</text><text x="110" y="390" fill="#8d9099" font-size="14">500 g</text>
+        <rect x="262" y="354" width="76" height="32" rx="16" fill="#26302c"/><text x="300" y="375" fill="#ece9e2" text-anchor="middle">−  1  +</text>
+      </g>
+      <rect x="26" y="446" width="328" height="150" rx="18" fill="#1d2421"/>
+      <g font-size="15" fill="#8d9099"><text x="46" y="484">Subtotal</text><text x="334" y="484" text-anchor="end" fill="#ece9e2">LKR 1,140</text><text x="46" y="516">Delivery</text><text x="334" y="516" text-anchor="end" fill="#3ddc84">Free</text></g>
+      <line x1="46" y1="536" x2="334" y2="536" stroke="#2a332f"/>
+      <text x="46" y="574" fill="#ece9e2" font-size="18" font-weight="700">Total</text><text x="334" y="574" fill="#ece9e2" font-size="18" font-weight="700" text-anchor="end">LKR 1,140</text>
+      <rect x="26" y="640" width="328" height="60" rx="30" fill="#3ddc84"/><text x="190" y="677" fill="#0e1210" font-size="17" font-weight="700" text-anchor="middle">Place order</text>
+    </g>
+  </g>
+  <!-- order toast -->
+  <g transform="translate(1180 700)">
+    <rect width="300" height="96" rx="22" fill="#1d2421" stroke="#2a332f" stroke-width="2"/>
+    <circle cx="48" cy="48" r="22" fill="#3ddc84"/><path d="M38 48 l7 7 l13 -14" stroke="#0e1210" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="84" y="42" fill="#ece9e2" font-size="16" font-weight="600">Order confirmed</text><text x="84" y="66" fill="#8d9099" font-size="14">Arriving in 35 min</text>
+  </g>
+</svg>

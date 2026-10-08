@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="10%" cy="100%" r="90%"><stop offset="0" stop-color="#ffb02e" stop-opacity=".3"/><stop offset="1" stop-color="#ffb02e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#12100c"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <g transform="translate(150 110) rotate(-2)">
+    <rect width="1300" height="780" rx="26" fill="#1a1712" stroke="#332c20" stroke-width="2"/>
+    <!-- sidebar -->
+    <rect width="250" height="780" rx="26" fill="#16130f"/><rect x="200" width="50" height="780" fill="#16130f"/>
+    <g transform="translate(32 44)"><path d="M0 22 L32 6 L64 22 L32 38z" fill="#ffb02e"/><path d="M12 28 v14 q20 12 40 0 v-14" stroke="#ffb02e" stroke-width="4" fill="none"/></g>
+    <text x="108" y="74" fill="#f3ece0" font-size="20" font-weight="700">CampusOS</text>
+    <g font-size="15" fill="#a09684">
+      <text x="40" y="150">Dashboard</text>
+      <rect x="22" y="174" width="206" height="42" rx="10" fill="#2a241a"/><text x="40" y="201" fill="#f3ece0">Timetable</text>
+      <text x="40" y="252">Students</text><text x="40" y="298">Registration</text><text x="40" y="344">Results</text><text x="40" y="390">Lecturers</text>
+    </g>
+    <!-- header -->
+    <text x="290" y="80" fill="#f3ece0" font-size="30" font-weight="700">Weekly timetable</text>
+    <text x="290" y="112" fill="#a09684" font-size="15">BSc Software Engineering · Year 3 · Batch A</text>
+    <!-- grid -->
+    <g transform="translate(290 150)">
+      <g font-size="14" fill="#a09684"><text x="90" y="20">Monday</text><text x="290" y="20">Tuesday</text><text x="490" y="20">Wednesday</text><text x="690" y="20">Thursday</text><text x="890" y="20">Friday</text></g>
+      <g font-size="13" fill="#6f6758"><text x="0" y="68">08:00</text><text x="0" y="178">10:00</text><text x="0" y="288">12:00</text><text x="0" y="398">14:00</text><text x="0" y="508">16:00</text></g>
+      <g stroke="#2a241a"><line x1="70" y1="40" x2="980" y2="40"/><line x1="70" y1="150" x2="980" y2="150"/><line x1="70" y1="260" x2="980" y2="260"/><line x1="70" y1="370" x2="980" y2="370"/><line x1="70" y1="480" x2="980" y2="480"/><line x1="70" y1="590" x2="980" y2="590"/></g>
+      <g font-size="15" font-weight="600">
+        <rect x="80" y="50" width="180" height="150" rx="14" fill="#ffb02e"/><text x="96" y="82" fill="#1a1712">Software</text><text x="96" y="102" fill="#1a1712">Architecture</text><text x="96" y="184" fill="#1a1712" font-size="12" font-weight="400">Hall A · 08:00</text>
+        <rect x="280" y="160" width="180" height="150" rx="14" fill="#7cc4ff"/><text x="296" y="192" fill="#1a1712">Mobile App Dev</text><text x="296" y="294" fill="#1a1712" font-size="12" font-weight="400">Lab 2 · 10:00</text>
+        <rect x="480" y="50" width="180" height="100" rx="14" fill="#f0a3ff"/><text x="496" y="82" fill="#1a1712">Database</text><text x="496" y="102" fill="#1a1712">Systems</text>
+        <rect x="680" y="270" width="180" height="200" rx="14" fill="#ffb02e" fill-opacity=".85"/><text x="696" y="302" fill="#1a1712">Final Year</text><text x="696" y="322" fill="#1a1712">Project</text><text x="696" y="454" fill="#1a1712" font-size="12" font-weight="400">Supervisor meeting</text>
+        <rect x="880" y="160" width="100" height="150" rx="14" fill="#8ee5a1"/><text x="894" y="192" fill="#1a1712">AI &amp;</text><text x="894" y="212" fill="#1a1712">ML</text>
+        <rect x="80" y="380" width="180" height="100" rx="14" fill="#8ee5a1" fill-opacity=".8"/><text x="96" y="412" fill="#1a1712">Cloud</text><text x="96" y="432" fill="#1a1712">Computing</text>
+        <rect x="480" y="380" width="180" height="150" rx="14" fill="#7cc4ff" fill-opacity=".8"/><text x="496" y="412" fill="#1a1712">Web Dev</text><text x="496" y="514" fill="#1a1712" font-size="12" font-weight="400">Lab 1 · 14:00</text>
+      </g>
+    </g>
+  </g>
+</svg>

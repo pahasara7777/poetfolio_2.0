@@ -1,0 +1,451 @@
+{
+  "profile": {
+    "name": "Pahasara Lekamge",
+    "firstName": "Pahasara",
+    "role": "Full Stack Developer",
+    "tagline": "I make the complex simple.",
+    "intro": "Final-year Software Engineering student building web and mobile products end to end — from database schema and APIs to the pixels people actually touch.",
+    "about": [
+      "I'm a final-year BSc (Hons) Software Engineering student at ICBT Campus (Cardiff Metropolitan University), based in Kandy, Sri Lanka.",
+      "I'm currently a Software Engineering Intern at Raxwo (Pvt) Ltd, a custom software company building web, mobile, ERP and POS solutions for businesses in Sri Lanka and worldwide.",
+      "I enjoy the whole stack: designing role-based systems and concurrency-safe backends, shipping cross-platform mobile apps in Flutter, and wiring LLMs like Claude into products that feel genuinely useful.",
+      "Before that, I spent a year as an IT Support Assistant keeping an office's machines and network running — which taught me that software only matters when it works for the people using it."
+    ],
+    "location": "Kandy, Sri Lanka",
+    "email": "pahasaralekamge908@gmail.com",
+    "phone": "+94 77 432 9508",
+    "github": "https://github.com/pahasara7777",
+    "linkedin": "https://linkedin.com/in/pahasara-lekamge",
+    "cvUrl": "cv/Pahasara_Lekamge_CV.pdf",
+    "photo": "images/profile.jpg",
+    "available": true,
+    "availability": "Software Engineering Intern @ Raxwo",
+    "languages": [
+      "Sinhala (Native)",
+      "English (Conversational)"
+    ],
+    "stats": [
+      {
+        "value": "20+",
+        "label": "Projects built"
+      },
+      {
+        "value": "20+",
+        "label": "Technologies"
+      },
+      {
+        "value": "3",
+        "label": "Platforms — web, mobile, AI"
+      }
+    ],
+    "currentRole": {
+      "title": "Software Engineering Intern",
+      "company": "Raxwo (Pvt) Ltd",
+      "url": "https://raxwo.net/"
+    },
+    "aboutPhoto": "images/about.jpg"
+  },
+  "timeline": [
+    {
+      "type": "work",
+      "title": "Software Engineering Intern",
+      "org": "Raxwo (Pvt) Ltd · Weliweriya",
+      "url": "https://raxwo.net/",
+      "period": "2026 — Present",
+      "points": [
+        "Working with the development team on custom software, web and mobile applications for clients in Sri Lanka and abroad.",
+        "Contributing to Raxwo's business products, including industry-specific ERP and POS systems."
+      ]
+    },
+    {
+      "type": "education",
+      "title": "BSc (Hons) Software Engineering",
+      "org": "ICBT Campus · Cardiff Metropolitan University",
+      "period": "2025 — Present",
+      "points": [
+        "Final year. Focus on full-stack, mobile and AI-integrated systems."
+      ],
+      "links": [
+        {
+          "label": "ICBT Campus",
+          "url": "https://icbt.lk/"
+        },
+        {
+          "label": "Cardiff Metropolitan University",
+          "url": "https://www.cardiffmet.ac.uk/"
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "title": "IT Support Assistant (Part-time)",
+      "org": "New Kandy Delight, Manikhinna",
+      "period": "2024 — 2025",
+      "points": [
+        "Diagnosed and resolved hardware and software issues across office computers and peripherals, minimising downtime.",
+        "Delivered responsive day-to-day technical support to staff.",
+        "Configured and maintained systems for smooth, uninterrupted operations.",
+        "Supported network troubleshooting and device setup."
+      ]
+    },
+    {
+      "type": "education",
+      "title": "HND in Software Engineering",
+      "org": "ICBT Campus · Cardiff Metropolitan University",
+      "period": "2024",
+      "points": [
+        "Foundations in software design, OOP, databases and web development."
+      ],
+      "links": [
+        {
+          "label": "ICBT Campus",
+          "url": "https://icbt.lk/"
+        },
+        {
+          "label": "Cardiff Metropolitan University",
+          "url": "https://www.cardiffmet.ac.uk/"
+        }
+      ]
+    },
+    {
+      "type": "education",
+      "title": "Secondary Education",
+      "org": "Sri Chandananda Buddhist College · Kandy",
+      "period": "School",
+      "points": [
+        "Completed my school education in Kandy before moving into software engineering."
+      ],
+      "url": "https://www.linkedin.com/company/chandananda/about/"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "Dart",
+        "SQL",
+        "C#",
+        "C++",
+        "Python",
+        "HTML & CSS"
+      ]
+    },
+    {
+      "group": "Frameworks",
+      "items": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Flutter",
+        "FastAPI",
+        "Flask"
+      ]
+    },
+    {
+      "group": "Data",
+      "items": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Firebase",
+        "Supabase"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Git & GitHub",
+        "Docker",
+        "Vitest",
+        "Postman",
+        "VS Code",
+        "Stripe API",
+        "Claude API"
+      ]
+    },
+    {
+      "group": "ML & Data",
+      "items": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "group": "Practices",
+      "items": [
+        "REST API design",
+        "RBAC",
+        "Agile",
+        "UI/UX design",
+        "Multi-tenant SaaS",
+        "Automated testing"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "desc": "Fast, responsive web apps with React and Next.js — built to be maintained, not just launched.",
+      "tags": [
+        "React",
+        "Next.js",
+        "TypeScript"
+      ]
+    },
+    {
+      "title": "Mobile Apps",
+      "desc": "Cross-platform apps in Flutter with offline storage, auth and real-time backends.",
+      "tags": [
+        "Flutter",
+        "Firebase"
+      ]
+    },
+    {
+      "title": "Backend & APIs",
+      "desc": "REST APIs, data modelling and role-based access control that hold up under real use.",
+      "tags": [
+        "Node",
+        "NestJS",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "AI Integration",
+      "desc": "Putting LLMs like Claude to work inside products — itineraries, assistants, smart workflows.",
+      "tags": [
+        "Claude API",
+        "FastAPI"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "FixFlow",
+      "subtitle": "Multi-branch service & inventory platform",
+      "kind": "Personal",
+      "categories": [
+        "web",
+        "backend"
+      ],
+      "summary": "A full-stack platform for a multi-branch electronics repair chain that streamlines service operations and inventory control across every location.",
+      "highlights": [
+        "Role-based access control and a repair-order workflow engine enforcing secure, multi-step service processes",
+        "Concurrency-safe inventory transactions that eliminate stock conflicts under simultaneous updates"
+      ],
+      "tech": [
+        "NestJS",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "github": "https://github.com/pahasara7777/fixflow-repair-management",
+      "featured": true,
+      "order": 1,
+      "image": "images/projects/fixflow.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "TravelMate.lk",
+      "subtitle": "AI travel planner for Sri Lanka",
+      "kind": "Final Year",
+      "categories": [
+        "mobile",
+        "ai"
+      ],
+      "summary": "An AI-powered mobile app that generates personalised Sri Lanka travel itineraries using the Claude API.",
+      "highlights": [
+        "Claude API integration for itinerary generation tailored to each traveller",
+        "Real-time weather data combined with a custom budget-estimation engine for cost-aware plans"
+      ],
+      "tech": [
+        "Flutter",
+        "FastAPI",
+        "Claude API"
+      ],
+      "github": "https://github.com/pahasara7777/travelmate_frontend",
+      "featured": true,
+      "order": 2,
+      "image": "images/projects/travelmate.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "The Cupping Room",
+      "subtitle": "Coffee shop ordering platform",
+      "kind": "Personal",
+      "categories": [
+        "web"
+      ],
+      "summary": "A full-stack coffee shop ordering platform with secure, end-to-end payments.",
+      "highlights": [
+        "Stripe checkout with end-to-end payment processing",
+        "Supabase for authentication, database and backend services"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Stripe"
+      ],
+      "github": "https://github.com/pahasara7777/the-cupping-room",
+      "featured": true,
+      "order": 3,
+      "image": "images/projects/cupping-room.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "Workforce Classifier",
+      "subtitle": "Employee department predictor",
+      "kind": "Academic",
+      "categories": [
+        "ai",
+        "backend"
+      ],
+      "summary": "A Flask web app that packages a trained ML model to predict an employee's department from role, salary and performance data.",
+      "highlights": [
+        "Tuned Logistic Regression vs. MLP neural network, selected by validation Macro F1 and accuracy",
+        "JSON prediction API plus browser UI, reproducing the exact training-time preprocessing for leak-free inference"
+      ],
+      "tech": [
+        "Python",
+        "Flask",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "github": "https://github.com/pahasara7777/department_predictor_app",
+      "featured": false,
+      "order": 4,
+      "image": "images/projects/workforce-classifier.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "QuickCart",
+      "subtitle": "Grocery delivery app",
+      "kind": "Personal",
+      "categories": [
+        "mobile"
+      ],
+      "summary": "A Flutter grocery delivery app with a Firebase backend covering authentication, cart and order management.",
+      "highlights": [
+        "Firebase Auth and Firestore-backed cart and orders"
+      ],
+      "tech": [
+        "Flutter",
+        "Firebase"
+      ],
+      "github": "https://github.com/pahasara7777/quickcart",
+      "featured": false,
+      "order": 5,
+      "image": "images/projects/quickcart.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "Ocean View Reservations",
+      "subtitle": "Resort booking system",
+      "kind": "Academic",
+      "categories": [
+        "backend"
+      ],
+      "summary": "A distributed Java online room-reservation system for a resort, covering booking, availability and reservation management.",
+      "highlights": [
+        "Distributed architecture handling availability and bookings"
+      ],
+      "tech": [
+        "Java"
+      ],
+      "github": "https://github.com/pahasara7777/Ocean-View-Reservation-System",
+      "featured": false,
+      "order": 6,
+      "image": "images/projects/ocean-view.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "Campus Management System",
+      "subtitle": "Academic operations web app",
+      "kind": "Academic",
+      "categories": [
+        "web",
+        "backend"
+      ],
+      "summary": "A full-stack campus management web application covering student registration, scheduling and results.",
+      "highlights": [
+        "Relational MySQL schema designed around core academic workflows"
+      ],
+      "tech": [
+        "Java",
+        "HTML/CSS",
+        "MySQL"
+      ],
+      "github": "",
+      "featured": false,
+      "order": 7,
+      "image": "images/projects/campus.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "Task Manager",
+      "subtitle": "Cross-platform to-do app",
+      "kind": "Personal",
+      "categories": [
+        "mobile"
+      ],
+      "summary": "A cross-platform task manager with task creation, due-date reminders and offline local storage.",
+      "highlights": [
+        "Offline-first local storage with clean, minimal UI"
+      ],
+      "tech": [
+        "Flutter",
+        "Dart"
+      ],
+      "github": "https://github.com/pahasara7777/Todo-app",
+      "featured": false,
+      "order": 8,
+      "image": "images/projects/task-manager.svg",
+      "isPrivate": false,
+      "company": ""
+    },
+    {
+      "title": "Next.js Auth CRUD",
+      "subtitle": "Role-based CRUD app with JWT auth",
+      "kind": "Personal",
+      "isPrivate": false,
+      "company": "",
+      "categories": [
+        "web",
+        "backend"
+      ],
+      "summary": "A full-stack Next.js app with registration, login and separate admin and user dashboards for creating, editing and deleting records.",
+      "highlights": [
+        "bcrypt password hashing and JWT sessions with route protection",
+        "Next.js API routes backed by MongoDB through Mongoose"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "MongoDB",
+        "Mongoose",
+        "Tailwind CSS"
+      ],
+      "github": "https://github.com/pahasara7777/crud",
+      "live": "",
+      "image": "images/projects/crud.svg",
+      "featured": false,
+      "order": 9
+    }
+  ]
+}

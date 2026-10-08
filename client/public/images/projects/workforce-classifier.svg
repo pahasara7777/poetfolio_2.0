@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="15%" cy="0%" r="90%"><stop offset="0" stop-color="#9b7bff" stop-opacity=".35"/><stop offset="1" stop-color="#9b7bff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#9b7bff"/><stop offset="1" stop-color="#c9b8ff"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0f0e14"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <!-- network graph bg -->
+  <g stroke="#9b7bff" stroke-opacity=".18" stroke-width="1.5">
+    <line x1="1180" y1="120" x2="1320" y2="200"/><line x1="1180" y1="120" x2="1320" y2="300"/><line x1="1180" y1="220" x2="1320" y2="200"/><line x1="1180" y1="220" x2="1320" y2="300"/><line x1="1180" y1="320" x2="1320" y2="200"/><line x1="1180" y1="320" x2="1320" y2="300"/>
+    <line x1="1320" y1="200" x2="1450" y2="250"/><line x1="1320" y1="300" x2="1450" y2="250"/>
+  </g>
+  <g fill="#9b7bff"><circle cx="1180" cy="120" r="10"/><circle cx="1180" cy="220" r="10"/><circle cx="1180" cy="320" r="10"/><circle cx="1320" cy="200" r="12" fill="#c9b8ff"/><circle cx="1320" cy="300" r="12" fill="#c9b8ff"/><circle cx="1450" cy="250" r="16" fill="#ece9e2"/></g>
+  <!-- input form card -->
+  <g transform="translate(120 220)">
+    <rect width="520" height="640" rx="24" fill="#18161f" stroke="#2c2838" stroke-width="2"/>
+    <text x="36" y="64" fill="#ece9e2" font-size="24" font-weight="700">Predict department</text>
+    <text x="36" y="94" fill="#8d8a99" font-size="15">Employee details</text>
+    <g font-size="13" fill="#8d8a99">
+      <text x="36" y="148">JOB ROLE</text><rect x="36" y="160" width="448" height="54" rx="12" fill="#211e2a"/><text x="56" y="194" fill="#ece9e2" font-size="17">Backend Developer</text>
+      <text x="36" y="252">SALARY (LKR / MONTH)</text><rect x="36" y="264" width="448" height="54" rx="12" fill="#211e2a"/><text x="56" y="298" fill="#ece9e2" font-size="17">185,000</text>
+      <text x="36" y="356">PERFORMANCE SCORE</text><rect x="36" y="368" width="448" height="54" rx="12" fill="#211e2a"/>
+      <rect x="56" y="391" width="300" height="8" rx="4" fill="url(#b)"/><circle cx="356" cy="395" r="11" fill="#ece9e2"/><text x="464" y="401" fill="#ece9e2" font-size="16" text-anchor="end">4.2</text>
+      <text x="36" y="460">YEARS OF EXPERIENCE</text><rect x="36" y="472" width="448" height="54" rx="12" fill="#211e2a"/><text x="56" y="506" fill="#ece9e2" font-size="17">3</text>
+    </g>
+    <rect x="36" y="556" width="448" height="56" rx="28" fill="#9b7bff"/><text x="260" y="591" fill="#0f0e14" font-size="17" font-weight="700" text-anchor="middle">Run prediction →</text>
+  </g>
+  <!-- result card -->
+  <g transform="translate(700 220)">
+    <rect width="780" height="640" rx="24" fill="#18161f" stroke="#2c2838" stroke-width="2"/>
+    <text x="40" y="64" fill="#8d8a99" font-size="14">PREDICTION</text>
+    <text x="40" y="118" fill="#ece9e2" font-size="46" font-weight="700">Engineering</text>
+    <rect x="40" y="140" width="180" height="36" rx="18" fill="#9b7bff" fill-opacity=".18"/><text x="130" y="164" fill="#c9b8ff" font-size="15" text-anchor="middle">92% confidence</text>
+    <text x="40" y="236" fill="#8d8a99" font-size="14">CLASS PROBABILITIES</text>
+    <g font-size="16" fill="#ece9e2">
+      <text x="40" y="282">Engineering</text><rect x="220" y="266" width="460" height="22" rx="11" fill="#211e2a"/><rect x="220" y="266" width="423" height="22" rx="11" fill="url(#b)"/><text x="740" y="283" text-anchor="end">92%</text>
+      <text x="40" y="330">Product</text><rect x="220" y="314" width="460" height="22" rx="11" fill="#211e2a"/><rect x="220" y="314" width="23" height="22" rx="11" fill="#9b7bff" fill-opacity=".6"/><text x="740" y="331" text-anchor="end">5%</text>
+      <text x="40" y="378">Finance</text><rect x="220" y="362" width="460" height="22" rx="11" fill="#211e2a"/><rect x="220" y="362" width="9" height="22" rx="4" fill="#9b7bff" fill-opacity=".5"/><text x="740" y="379" text-anchor="end">2%</text>
+      <text x="40" y="426">HR</text><rect x="220" y="410" width="460" height="22" rx="11" fill="#211e2a"/><rect x="220" y="410" width="5" height="22" rx="2" fill="#9b7bff" fill-opacity=".4"/><text x="740" y="427" text-anchor="end">1%</text>
+    </g>
+    <line x1="40" y1="470" x2="740" y2="470" stroke="#2c2838"/>
+    <text x="40" y="512" fill="#8d8a99" font-size="14">MODEL COMPARISON · VALIDATION MACRO F1</text>
+    <g font-size="15">
+      <rect x="40" y="532" width="330" height="76" rx="14" fill="#211e2a"/><text x="62" y="564" fill="#ece9e2">Logistic Regression</text><text x="62" y="592" fill="#8d8a99" font-size="13">tuned · baseline</text>
+      <rect x="390" y="532" width="350" height="76" rx="14" fill="#9b7bff" fill-opacity=".14" stroke="#9b7bff" stroke-opacity=".5"/><text x="412" y="564" fill="#c9b8ff">MLP Neural Network</text><text x="412" y="592" fill="#8d8a99" font-size="13">compared on Macro F1 + accuracy</text>
+    </g>
+  </g>
+  <text x="120" y="160" fill="#c9b8ff" font-size="16" font-family="JetBrains Mono, monospace">POST /api/predict  →  200 OK</text>
+</svg>

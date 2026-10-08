@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="80%" cy="10%" r="90%"><stop offset="0" stop-color="#e08a4c" stop-opacity=".35"/><stop offset="1" stop-color="#e08a4c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="coffee" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#c58b5a"/><stop offset=".55" stop-color="#7a4a2a"/><stop offset="1" stop-color="#3d2416"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#141010"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <g transform="translate(150 120) rotate(2)">
+    <rect width="1300" height="800" rx="26" fill="#1b1614" stroke="#33292404" stroke-width="2"/>
+    <rect width="1300" height="800" rx="26" fill="none" stroke="#3a2f29" stroke-width="2"/>
+    <!-- nav -->
+    <text x="48" y="78" fill="#f3e9df" font-size="30" font-family="Georgia, serif" font-style="italic">The Cupping Room</text>
+    <g fill="#a8968a" font-size="15"><text x="560" y="74">Menu</text><text x="640" y="74">Beans</text><text x="720" y="74">Visit</text></g>
+    <rect x="1120" y="44" width="140" height="44" rx="22" fill="#e08a4c"/><text x="1190" y="72" fill="#1b1614" font-size="15" font-weight="700" text-anchor="middle">Cart · 3</text>
+    <!-- menu cards -->
+    <g>
+      <g transform="translate(48 130)">
+        <rect width="270" height="380" rx="20" fill="#231c19"/>
+        <circle cx="135" cy="140" r="86" fill="#efe6dc"/><circle cx="135" cy="140" r="70" fill="url(#coffee)"/>
+        <path d="M110 135 q25 -30 50 0 q-25 30 -50 0z" fill="#f3e9df" fill-opacity=".7"/>
+        <text x="24" y="282" fill="#f3e9df" font-size="20" font-weight="600">Flat White</text>
+        <text x="24" y="310" fill="#a8968a" font-size="14">Double ristretto, silky milk</text>
+        <text x="24" y="352" fill="#e08a4c" font-size="20" font-weight="700">LKR 950</text>
+        <circle cx="236" cy="345" r="18" fill="#e08a4c"/><text x="236" y="351" font-size="20" font-weight="700" fill="#1b1614" text-anchor="middle">+</text>
+      </g>
+      <g transform="translate(338 130)">
+        <rect width="270" height="380" rx="20" fill="#231c19"/>
+        <circle cx="135" cy="140" r="86" fill="#efe6dc"/><circle cx="135" cy="140" r="70" fill="#2a170d"/><circle cx="135" cy="140" r="70" fill="url(#coffee)" fill-opacity=".4"/>
+        <text x="24" y="282" fill="#f3e9df" font-size="20" font-weight="600">Ceylon Pour-over</text>
+        <text x="24" y="310" fill="#a8968a" font-size="14">Single origin, Nuwara Eliya</text>
+        <text x="24" y="352" fill="#e08a4c" font-size="20" font-weight="700">LKR 1,200</text>
+        <circle cx="236" cy="345" r="18" fill="#e08a4c"/><text x="236" y="351" font-size="20" font-weight="700" fill="#1b1614" text-anchor="middle">+</text>
+      </g>
+      <g transform="translate(48 530)">
+        <rect width="560" height="220" rx="20" fill="#231c19"/>
+        <text x="28" y="56" fill="#a8968a" font-size="13">TODAY'S ROAST</text>
+        <text x="28" y="100" fill="#f3e9df" font-size="30" font-family="Georgia, serif" font-style="italic">Ethiopia Yirgacheffe</text>
+        <text x="28" y="136" fill="#a8968a" font-size="15">Jasmine · Bergamot · Honey</text>
+        <g fill="#e08a4c"><circle cx="420" cy="110" r="10"/><circle cx="450" cy="90" r="10" fill-opacity=".7"/><circle cx="478" cy="120" r="10" fill-opacity=".5"/><circle cx="505" cy="96" r="10" fill-opacity=".8"/></g>
+      </g>
+    </g>
+    <!-- checkout -->
+    <g transform="translate(650 130)">
+      <rect width="600" height="620" rx="20" fill="#231c19"/>
+      <text x="32" y="60" fill="#f3e9df" font-size="24" font-weight="700">Your order</text>
+      <g font-size="17" fill="#f3e9df">
+        <text x="32" y="120">Flat White × 2</text><text x="568" y="120" text-anchor="end">LKR 1,900</text>
+        <text x="32" y="166">Ceylon Pour-over</text><text x="568" y="166" text-anchor="end">LKR 1,200</text>
+        <text x="32" y="212">Almond croissant</text><text x="568" y="212" text-anchor="end">LKR 650</text>
+      </g>
+      <line x1="32" y1="246" x2="568" y2="246" stroke="#3a2f29"/>
+      <text x="32" y="292" fill="#a8968a" font-size="17">Total</text><text x="568" y="294" fill="#f3e9df" font-size="28" font-weight="700" text-anchor="end">LKR 3,750</text>
+      <text x="32" y="356" fill="#a8968a" font-size="13">CARD DETAILS</text>
+      <rect x="32" y="372" width="536" height="60" rx="12" fill="#1b1614" stroke="#3a2f29"/>
+      <rect x="52" y="390" width="40" height="26" rx="5" fill="#e08a4c" fill-opacity=".5"/>
+      <text x="108" y="410" fill="#f3e9df" font-size="17" letter-spacing="2">4242 4242 4242 4242</text>
+      <rect x="32" y="446" width="260" height="60" rx="12" fill="#1b1614" stroke="#3a2f29"/><text x="52" y="483" fill="#a8968a" font-size="16">12 / 28</text>
+      <rect x="308" y="446" width="260" height="60" rx="12" fill="#1b1614" stroke="#3a2f29"/><text x="328" y="483" fill="#a8968a" font-size="16">CVC</text>
+      <rect x="32" y="530" width="536" height="60" rx="30" fill="#e08a4c"/>
+      <text x="300" y="567" fill="#1b1614" font-size="18" font-weight="700" text-anchor="middle">🔒 Pay LKR 3,750</text>
+    </g>
+  </g>
+</svg>
