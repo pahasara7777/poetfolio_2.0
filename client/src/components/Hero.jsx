@@ -36,13 +36,6 @@ export default function Hero({ profile }) {
 
       <div className="container hero-inner">
         <div className="hero-copy">
-          <motion.div {...rise(0.05)} className="status-pill">
-            <span className="pulse" />
-            {profile.currentRole ? (
-              <>{profile.currentRole.title} @ <a href={profile.currentRole.url} target="_blank" rel="noreferrer" className="status-link">{profile.currentRole.company.replace(/ \(Pvt\) Ltd/, '')}</a></>
-            ) : profile.availability}
-          </motion.div>
-
           <h1 className="hero-title">
             <motion.span className="line" {...rise(0.12)}>{first}</motion.span>
             <motion.span className="line line--indent" {...rise(0.2)}>
