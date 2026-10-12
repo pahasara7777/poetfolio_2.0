@@ -6,10 +6,10 @@
     "tagline": "I make the complex simple.",
     "intro": "Final-year Software Engineering student building web and mobile products end to end, from database schema and APIs to the pixels people actually touch.",
     "about": [
-      "I'm a final-year BSc (Hons) Software Engineering student at ICBT Campus (Cardiff Metropolitan University), based in Kandy, Sri Lanka.",
-      "I'm currently a Software Engineering Intern at Raxwo (Pvt) Ltd, a custom software company building web, mobile, ERP and POS solutions for businesses in Sri Lanka and worldwide.",
-      "I enjoy the whole stack: designing role-based systems and concurrency-safe backends, shipping cross-platform mobile apps in Flutter, and wiring LLMs like Claude into products that feel genuinely useful.",
-      "Before that, I spent a year as an IT Support Assistant keeping an office's machines and network running. It taught me that software only matters when it works for the people using it."
+      "I'm a full stack developer based in Kandy, Sri Lanka, currently in the final year of my Software Engineering degree.",
+      "I'm currently a Software Engineering Intern at Raxwo (Pvt) Ltd, where I contribute to custom web and mobile applications, as well as ERP and POS solutions, for clients in Sri Lanka and overseas.",
+      "I work across the full stack: designing role-based systems and reliable, concurrency-safe backends, building cross-platform mobile apps with Flutter, and integrating large language models such as Claude into practical, user-focused products.",
+      "Previously, I spent a year as an IT Support Assistant maintaining office systems and networks. That experience taught me that good software is measured by how well it serves the people who use it."
     ],
     "location": "Kandy, Sri Lanka",
     "email": "pahasaralekamge908@gmail.com",
@@ -60,16 +60,12 @@
     {
       "type": "education",
       "title": "BSc (Hons) Software Engineering",
-      "org": "ICBT Campus · Cardiff Metropolitan University",
+      "org": "Cardiff Metropolitan University",
       "period": "2025 – Present",
       "points": [
         "Final year. Focus on full-stack, mobile and AI-integrated systems."
       ],
       "links": [
-        {
-          "label": "ICBT Campus",
-          "url": "https://icbt.lk/"
-        },
         {
           "label": "Cardiff Metropolitan University",
           "url": "https://www.cardiffmet.ac.uk/"
@@ -91,31 +87,17 @@
     {
       "type": "education",
       "title": "HND in Software Engineering",
-      "org": "ICBT Campus · Cardiff Metropolitan University",
+      "org": "Cardiff Metropolitan University",
       "period": "2024",
       "points": [
         "Foundations in software design, OOP, databases and web development."
       ],
       "links": [
         {
-          "label": "ICBT Campus",
-          "url": "https://icbt.lk/"
-        },
-        {
           "label": "Cardiff Metropolitan University",
           "url": "https://www.cardiffmet.ac.uk/"
         }
       ]
-    },
-    {
-      "type": "education",
-      "title": "Secondary Education",
-      "org": "Sri Chandananda Buddhist College · Kandy",
-      "period": "School",
-      "points": [
-        "Completed my school education in Kandy before moving into software engineering."
-      ],
-      "url": "https://www.linkedin.com/company/chandananda/about/"
     }
   ],
   "skills": [

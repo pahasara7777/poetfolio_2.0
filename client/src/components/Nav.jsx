@@ -52,7 +52,7 @@ export default function Nav({ profile }) {
   }, [open]);
 
   return (
-    <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
+    <header className={`nav ${scrolled ? 'nav--scrolled' : ''} ${open ? 'nav--open' : ''}`}>
       <div className="nav-inner container">
         <a href="#top" className="brand" aria-label="Back to top">
           <span className="brand-mark">p.</span>
